@@ -3,7 +3,6 @@
 
 import plistlib
 import shutil
-import stat
 import subprocess
 import sys
 import uuid
